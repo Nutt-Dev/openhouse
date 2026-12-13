@@ -1,0 +1,245 @@
+:root {
+    --space-bg-deep: #0b0616;
+    --space-bg-nebula: #1b0c36;
+    --theme-purple-dark: #3b185f;
+    --theme-purple-main: #7b3fe4;
+    --theme-purple-glow: #a855f7;
+    --glass-bg: rgba(26, 15, 48, 0.72);
+    --glass-border: rgba(168, 85, 247, 0.35);
+    
+    /* ปรับขนาดฟอนต์พื้นฐานของ Bootstrap 5 ให้ใหญ่ขึ้น (จากปกติ 1rem / 16px) */
+    --bs-body-font-size: 1.125rem; /* ~18px */
+}
+
+html {
+    font-size: 17px; /* ขยายฐานฟอนต์หลักทั้งหน้าเว็บ */
+}
+
+body {
+    font-family: 'Prompt', sans-serif !important;
+    font-size: 1.1rem !important;
+    line-height: 1.65;
+    background-color: var(--space-bg-deep);
+    background-image: 
+        radial-gradient(circle at 15% 20%, rgba(123, 63, 228, 0.25) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(59, 24, 95, 0.45) 0%, transparent 50%),
+        radial-gradient(1.5px 1.5px at 20% 30%, #ffffff, transparent),
+        radial-gradient(1px 1px at 70% 15%, rgba(255,255,255,0.8), transparent),
+        radial-gradient(2px 2px at 40% 80%, rgba(168, 85, 247, 0.9), transparent),
+        radial-gradient(1px 1px at 85% 40%, #ffffff, transparent);
+    background-size: 100% 100%, 100% 100%, 350px 350px, 250px 250px, 400px 400px, 300px 300px;
+    color: #f3effb;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ขยายขนาดหัวข้อและป้ายกำกับในฟอร์ม */
+h3 { font-size: 1.75rem !important; }
+h4 { font-size: 1.5rem !important; }
+
+.form-label {
+    font-size: 1.1rem !important;
+    margin-bottom: 0.5rem;
+}
+
+/* ขยายตัวหนังสือในช่องกรอกข้อมูลและปุ่มกด */
+.form-control-space, .form-select-space {
+    font-size: 1.08rem !important;
+    padding: 0.7rem 1rem !important;
+    background-color: rgba(11, 6, 22, 0.65) !important;
+    border: 1px solid rgba(168, 85, 247, 0.3) !important;
+    color: #ffffff !important;
+    border-radius: 0.75rem;
+}
+
+.form-control-space::placeholder {
+    color: rgba(216, 180, 254, 0.45);
+}
+
+.form-control-space:focus, .form-select-space:focus {
+    background-color: rgba(20, 11, 38, 0.9) !important;
+    border-color: var(--theme-purple-glow) !important;
+    box-shadow: 0 0 0 0.25rem rgba(168, 85, 247, 0.25) !important;
+    color: #ffffff !important;
+}
+
+.form-select-space option {
+    background-color: #1b0c36;
+    color: #ffffff;
+}
+
+/* ขยายข้อความรอง (.small) และ Badge ไม่ให้เล็กจนเกินไป */
+small, .small {
+    font-size: 0.95rem !important;
+}
+
+.badge {
+    font-size: 0.9rem !important;
+}
+
+.btn-space {
+    font-size: 1.12rem !important;
+    padding: 0.75rem 1.25rem;
+    background: linear-gradient(135deg, #5b2c83 0%, #8b5cf6 100%);
+    border: 1px solid rgba(216, 180, 254, 0.4);
+    color: #ffffff;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 15px rgba(123, 63, 228, 0.45);
+    transition: all 0.25s ease;
+}
+
+.btn-space:hover {
+    background: linear-gradient(135deg, #6d359c 0%, #9333ea 100%);
+    color: #ffffff;
+    box-shadow: 0 6px 25px rgba(168, 85, 247, 0.75);
+    transform: translateY(-2px);
+}
+
+/* Navbar กระจกโปร่งแสง */
+.navbar-space {
+    background: rgba(15, 8, 30, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.navbar-brand {
+    font-size: 1.35rem !important;
+}
+
+/* การ์ดสไตล์ยานอวกาศ (Glassmorphism) */
+.space-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.55), 0 0 20px rgba(123, 63, 228, 0.15);
+    border-radius: 1.5rem;
+}
+
+.text-purple-glow {
+    color: #d8b4fe !important;
+    text-shadow: 0 0 12px rgba(168, 85, 247, 0.6);
+}
+
+.badge-space {
+    background: rgba(123, 63, 228, 0.25);
+    border: 1px solid var(--theme-purple-glow);
+    color: #e9d5ff;
+}
+
+/* สไตล์บัตร Boarding Pass อวกาศ */
+.ticket-space-header {
+    background: linear-gradient(135deg, rgba(59, 24, 95, 0.9), rgba(123, 63, 228, 0.85));
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.ticket-divider-space {
+    border-top: 2px dashed rgba(168, 85, 247, 0.45);
+    position: relative;
+}
+
+.ticket-divider-space::before,
+.ticket-divider-space::after {
+    content: '';
+    position: absolute;
+    top: -12px;
+    width: 24px;
+    height: 24px;
+    background-color: var(--space-bg-deep);
+    border-radius: 50%;
+    border: 1px solid var(--glass-border);
+}
+
+.ticket-divider-space::before { left: -13px; }
+.ticket-divider-space::after { right: -13px; }
+
+.qr-glow-box {
+    background: #ffffff;
+    border-radius: 1rem;
+    padding: 0.85rem;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.55);
+}
+
+/* ไฮไลต์ปุ่มบน Navbar เมื่ออยู่หน้านั้น */
+.btn-nav-active {
+    opacity: 1 !important;
+    border: 1.5px solid #ffffff !important;
+    box-shadow: 0 0 18px rgba(168, 85, 247, 0.9), inset 0 0 8px rgba(255, 255, 255, 0.25) !important;
+    transform: scale(1.03);
+}
+
+/* กรอบกล้องสแกน QR Code */
+.scanner-frame {
+    position: relative;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    border: 2px solid var(--theme-purple-glow);
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.35);
+    background-color: #070310;
+    min-height: 280px;
+}
+
+/* ปรับแต่งปุ่มของไลบรารี html5-qrcode ให้เข้ากับธีม */
+#reader button {
+    background: linear-gradient(135deg, #5b2c83 0%, #8b5cf6 100%) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(216, 180, 254, 0.4) !important;
+    border-radius: 0.6rem !important;
+    padding: 0.5rem 1rem !important;
+    font-family: 'Sarabun', sans-serif !important;
+    font-size: 1rem !important;
+    margin: 0.4rem !important;
+}
+
+#reader select {
+    background-color: #1b0c36 !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(168, 85, 247, 0.4) !important;
+    border-radius: 0.5rem !important;
+    padding: 0.4rem !important;
+    font-family: 'Sarabun', sans-serif !important;
+}
+
+/* รายการประวัติการเช็กอินล่าสุด */
+.checkin-log-item {
+    background: rgba(11, 6, 22, 0.55);
+    border: 1px solid rgba(168, 85, 247, 0.25);
+    border-radius: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.checkin-log-item:hover {
+    border-color: var(--theme-purple-glow);
+    background: rgba(26, 15, 48, 0.85);
+}
+
+main {
+    flex: 1;
+}
+
+/* สไตล์ Footer ธีมอวกาศ */
+.footer-space {
+    background: rgba(15, 8, 30, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--glass-border);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.footer-link {
+    color: rgba(243, 239, 251, 0.75);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.footer-link:hover {
+    color: #d8b4fe;
+    text-shadow: 0 0 8px rgba(168, 85, 247, 0.8);
+}
+
+
+
+
+

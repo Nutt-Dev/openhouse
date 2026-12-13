@@ -1,0 +1,31 @@
+# Laravel & PHP Dependencies
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+
+# Environment & Secret Files (ห้ามเอาขึ้น Git เด็ดขาด)
+.env
+.env.backup
+.env.production
+
+# Cache, Test & IDE Files
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# ไฟล์ระบบปฏิบัติการ
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# โฟลเดอร์ Log หรือไฟล์ชั่วคราวของ Docker
+*.log
+docker-compose.override.yml
