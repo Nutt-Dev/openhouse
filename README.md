@@ -73,7 +73,7 @@
 
 1. **โคลนโปรเจกต์ลงเครื่อง**
    ```bash
-   git clone https://github.com/nuttarin-projects/openhouse.git
+   git clone https://github.com/Nutt-Dev/openhouse.git
    cd openhouse
    ```
 
